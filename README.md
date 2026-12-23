@@ -1,5 +1,5 @@
-# LEETCODE TELL!
-## A flashcard app that helps user identify the tells in leetcode questions to quickly identify the pattern and how to solve it. Also, tracks when you should study each pattern based on forgetting curve.
+# Leetcode Tell
+A flashcard app that helps user identify the tells in leetcode questions to quickly identify the pattern and how to solve it. Also, tracks when you should study each pattern based on forgetting curve.
 
 ## Why I Built It?
 Leetcode is all about patterns. That's what everyone says.
